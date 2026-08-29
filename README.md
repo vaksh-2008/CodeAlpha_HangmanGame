@@ -4,17 +4,17 @@ A simple text-based Hangman game developed using Python as part of the CodeAlpha
 
 ## Features
 
-- 5 predefined words
-- Random word selection
-- One-letter-at-a-time guessing
-- Maximum 6 wrong guesses
-- Console-based gameplay
-- Input validation
+* 5 predefined words
+* Random word selection
+* One-letter-at-a-time guessing
+* Maximum 6 wrong guesses
+* Console-based gameplay
+* Input validation
 
 ## Technologies Used
 
-- Python
-- Random module
+* Python
+* Random module
 
 ## How to Run
 
@@ -25,3 +25,8 @@ A simple text-based Hangman game developed using Python as part of the CodeAlpha
 
 ```bash
 python hangman.py
+```
+
+## Project
+
+This project was created for CodeAlpha Python Programming Internship – Task 1.
